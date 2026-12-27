@@ -1,0 +1,48 @@
+# Dependencies
+node_modules/
+vendor/
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+*.keystore
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+*.pem
+
+# Databases & local caches
+*.sqlite*
+.phpunit.result.cache
+.phpunit.cache/
+.expo/
+.metro-health-check*
+
+# Local editor / AI agent / boilerplate files
+AGENTS.md
+backend/README.md
+.claude/
+.idea/
+.vscode/
+.fleet/
+.nova/
+.zed/
+
+# Internal docs & duplicate assets (kept locally, excluded from public repo)
+/docs/
+/FarmOS Smart Farm App UI Collage.png
+
+# Build & runtime outputs
+android/app/build/
+dist/
+web-build/
+storage/logs/
+*.log
+*.tsbuildinfo
+
+# OS junk
+.DS_Store
+Thumbs.db
